@@ -8,6 +8,6 @@ def test_tables(playwright):
     for index in range(allhead.count()):
         if page.locator("th").nth(index).filter(has_text="Price").count()>0:
             colValue = index
-            print(f"Price coloum Value {colValue}")
+            print("Price coloum Value {colValue}")
             break
     RiceRow =page.locator("tr").filter(has_text="Rice")
